@@ -1,0 +1,22 @@
+.catalog {
+    padding: 16px;
+}
+
+.catalogTitle {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.catalogLoader {
+    display: flex;
+    justify-content: center;
+    padding: 32px 0;
+    color: #00B0F0;
+}
+
+.catalogEmpty {
+    font-size: 14px;
+    text-align: center;
+    padding: 32px 0;
+}

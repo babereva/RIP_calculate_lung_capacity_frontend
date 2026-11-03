@@ -1,0 +1,45 @@
+.navbar.tabBar {
+    flex-shrink: 0;
+    height: 64px;
+    padding: 0;
+    background: #1B365D;
+}
+
+.tabBarNav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.nav-link.tabBarItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 0;
+    border: none;
+    background: none;
+    color: #FFFFFF;
+    font-size: 13px;
+}
+
+.nav-link.tabBarItem:hover {
+    color: #00B0F0;
+}
+
+.nav-link.tabBarItemActive {
+    color: #00B0F0;
+    font-weight: 700;
+}
+
+.nav-link.tabBarItem.disabled,
+.nav-link.tabBarItem:disabled {
+    color: #FFFFFF;
+    opacity: 0.35;
+}
+
+.tabBarIcon {
+    width: 24px;
+    height: 24px;
+}

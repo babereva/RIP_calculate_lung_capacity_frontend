@@ -1,0 +1,44 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #DFDFDF;
+    color: #1B365D;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.appShell {
+    display: flex;
+    flex-direction: column;
+    max-width: 430px;
+    height: 100vh;
+    margin: 0 auto;
+    background: #FFFFFF;
+    box-shadow: 0 0 24px rgba(0, 0, 0, 0.12);
+}
+
+.appContent {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.btn.appButton {
+    background: #FFFFFF;
+    color: #00B0F0;
+    border: 1px solid #00B0F0;
+    border-radius: 3px;
+    padding: 6px 18px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btn.appButton:hover,
+.btn.appButton:focus,
+.btn.appButton:active {
+    background: #00B0F0;
+    color: #FFFFFF;
+    border-color: #00B0F0;
+}
