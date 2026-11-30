@@ -1,0 +1,14 @@
+.loadingOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(27, 54, 93, 0.25);
+    cursor: wait;
+}
+
+.loadingOverlaySpinner {
+    color: #00B0F0;
+}
