@@ -1,0 +1,38 @@
+.login {
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 80px 24px 16px;
+}
+
+.loginTitle {
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.loginGroup {
+    margin-bottom: 14px;
+}
+
+.form-label.loginLabel {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.form-control.loginField {
+    background: #DFDFDF;
+    border: none;
+    border-radius: 3px;
+    font-size: 13px;
+    color: #1B365D;
+}
+
+.btn.loginButton {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 8px 0;
+    font-size: 13px;
+}

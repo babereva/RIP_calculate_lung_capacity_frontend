@@ -1,0 +1,141 @@
+.draft {
+    display: flex;
+    flex-direction: column;
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 20px 20px 16px;
+}
+
+.draftTitle {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.draftStatus {
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.draftForm {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-label.draftLabel {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.form-control.draftField {
+    background: #DFDFDF;
+    border: none;
+    border-radius: 3px;
+    margin-bottom: 8px;
+    font-size: 11px;
+    color: #1B365D;
+}
+
+.form-control.draftTextarea {
+    height: 60px;
+}
+
+.draftRow {
+    display: flex;
+    gap: 9px;
+}
+
+.draftCell {
+    width: 100%;
+}
+
+.draftMedia {
+    display: block;
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    background: #DFDFDF;
+    border-radius: 3px;
+    margin-bottom: 6px;
+}
+
+.draftVideo {
+    height: 195px;
+}
+
+.form-control.draftFileInput {
+    display: none;
+}
+
+
+
+.btn.draftSubmit {
+    align-self: center;
+    margin-top: 10px;
+}
+
+.form-label.draftPicker {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 155px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    border: 1px dashed #00B0F0;
+    border-radius: 3px;
+    background: #F5FAFD;
+    color: #00B0F0;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.form-label.draftPicker:hover {
+    background: #E6F6FD;
+}
+
+.form-label.draftPickerVideo {
+    height: 195px;
+}
+
+.form-label.draftPickerFilled {
+    border: 1px solid #DFDFDF;
+    background: #DFDFDF;
+}
+
+.draftPickerMedia {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (min-width: 768px) {
+    .draft {
+        padding: 28px 32px;
+    }
+
+    .draftTitle {
+        font-size: 22px;
+    }
+
+    .form-label.draftLabel {
+        font-size: 14px;
+    }
+
+    .form-control.draftField {
+        font-size: 13px;
+    }
+
+    .draftMedia,
+    .form-label.draftPicker {
+        height: 220px;
+    }
+
+    .draftVideo,
+    .form-label.draftPickerVideo {
+        height: 300px;
+    }
+}

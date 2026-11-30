@@ -1,0 +1,29 @@
+.loadingOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    cursor: wait;
+    animation: loadingOverlayShow 0.2s ease 0.3s forwards;
+}
+
+.loadingOverlaySpinner {
+    color: #00B0F0;
+    opacity: 0;
+    animation: loadingSpinnerShow 0.2s ease 0.3s forwards;
+}
+
+@keyframes loadingOverlayShow {
+    to {
+        background: rgba(27, 54, 93, 0.25);
+    }
+}
+
+@keyframes loadingSpinnerShow {
+    to {
+        opacity: 1;
+    }
+}
