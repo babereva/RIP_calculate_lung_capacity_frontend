@@ -33,3 +33,9 @@
         margin-bottom: 20px;
     }
 }
+
+@media (max-width: 359.98px) {
+    .row.catalogRow > * {
+        width: 100%;
+    }
+}
