@@ -74,8 +74,38 @@
     }
 }
 
+@media (min-width: 992px) {
+    .patientCardImage {
+        height: 180px;
+    }
+
+    .card.patientCard {
+        padding: 10px;
+    }
+
+    .card-title.patientCardTitle {
+        font-size: 15px;
+    }
+
+    .card-text.patientCardParam {
+        font-size: 14px;
+    }
+
+    .patientCardLikes {
+        font-size: 15px;
+    }
+}
+
 @media (min-width: 1200px) {
     .patientCardImage {
-        height: 150px;
+        height: 220px;
+    }
+
+    .card-title.patientCardTitle {
+        font-size: 17px;
+    }
+
+    .card-text.patientCardParam {
+        font-size: 15px;
     }
 }

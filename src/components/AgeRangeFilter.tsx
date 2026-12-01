@@ -74,7 +74,7 @@ export const AgeRangeFilter: FC<Props> = ({
           </div>
         </div>
 
-        <Button className="appButton" type="submit" disabled={loading}>
+        <Button className="appButton ageFilterButton" type="submit" disabled={loading}>
           {buttonTitle}
         </Button>
       </div>

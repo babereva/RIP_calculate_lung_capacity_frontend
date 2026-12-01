@@ -58,7 +58,7 @@ const PatientCategoriesPage: FC = () => {
       {!categories.length && !isPending && !error ? (
         <p className="catalogEmpty">Категорий пациентов в этом диапазоне возраста пока нет</p>
       ) : (
-        <Row xs={2} sm={3} md={4} lg={5} xl={6} className="g-2 g-md-3">
+        <Row xs={2} sm={3} md={4} className="g-2 g-md-3 g-xl-4">
           {categories.map((item) => (
             <Col key={item.patient_category_id}>
               <PatientCategoryCard
